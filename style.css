@@ -1,0 +1,25 @@
+.container{
+    border: 1px solid black;
+    position: relative;
+    height: 300px;
+    width: 500px;
+    overflow: hidden;
+}
+.image{
+    height: 100%;
+    width: 100%;
+}
+.text{
+    position: absolute;
+    top:0px ;
+    right: 0px;
+    margin: 0px;
+    transition: all 1s linear 0s;
+    font-size: 2rem;
+    
+    transform: translateX(100%);
+}
+.container:hover>.text{
+    transform: translateX(0px);
+    
+}
